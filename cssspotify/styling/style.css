@@ -1,0 +1,415 @@
+*{
+    margin:0;
+}
+#container{
+    background-color: black;
+    height:auto;
+    width:100%;
+    margin:auto;
+    
+}
+
+#left{
+    height:500px;
+    background-color:black;
+    position:fixed;
+    float:left;
+    width:25%;
+}
+#humber{
+    height:30px;
+    display: none;
+}
+  #hum{
+    display:none;
+}
+.colours{
+    color: white;
+}
+
+.homeimg{
+    width:40px;
+    height:40px;
+    margin-left:10px;
+}
+a{
+    color:white;
+    text-decoration: none;
+}
+#library{
+    height:130px;
+    width:86%;
+    background-color: rgb(45, 41, 41);
+    margin-left:8px;
+    border-radius:5px;
+    color:white;
+    padding:10px;
+}
+#library h3{
+    margin-top: 6px;
+}
+#createplay{
+    height:30px;
+    width:70%;
+    border-radius: 15px;
+    background-color:white ;
+    padding:5px;
+    font-weight: bolder;
+}
+#creatplay p{
+    margin-top: 10px;
+}
+#library a{
+    color:black;
+    
+}
+#notice{
+    background-color: black;
+    height:130px;
+    width:80%;
+    margin-left: 22.5px;
+    padding:2px;
+    color:white;
+}
+#notice p   {
+    font-size: 15px;
+    line-height: 25px;
+    margin-top: 10px;
+
+}
+
+#right{
+    height:auto;
+    width:74%;
+    float:right;
+    background-color:black;
+    color:white;
+}
+#top{
+    width:96%;
+    height:auto;
+    padding:10px;
+}
+.songs{
+    height:50px;
+    width:200px;
+    background-color: white;
+    float:left;
+    margin:10px;
+}
+.imgs{
+    height: 50px;
+    width:25%;
+}
+#phead{
+    color:black;
+    margin-top:-40px;
+    margin-left:70px;
+    font-weight: bold;
+}
+#top h1{
+    margin-left:10px;
+    background-color: green;
+}#second h1{
+    margin-left: 10px;
+}
+#second{
+    height:auto;
+    width:96%;
+}
+.artist{
+    height:170px;
+    width:170px;
+    border-radius: 50%;
+    background-color: white;
+    margin:20px;
+    float:left;
+    margin-left:40px;
+    margin-top:30px;
+}
+.circles{
+    height: 170px;
+    width:170px;
+    border-radius: 50%;
+}
+#ends{
+    height:auto;
+    width:97%;
+    padding: 10px;
+}
+.leftimg{
+    height:30px;
+    width:40px;
+}
+.songpic{
+    height:35px;
+    width:40px;
+}
+#table{
+    float: left;
+}
+#rightside{
+    float:right;
+    
+}
+#table tr:hover{
+    background-color: green;
+}
+#best{
+    height: 400px;
+    width:97%;
+     padding:10px;
+     
+
+}
+
+.trend{
+   height:190px;
+   width:140px;
+   background-color: whitesmoke;
+   color:black;
+   font-size:13px;
+   text-align: center;
+   font-weight: bold;
+   float: left;
+   margin:10px;
+   margin-left:22px;
+}
+.trendimg{
+    height:140px;
+    width: 130px;
+    
+}
+.trend a{
+    color:black;
+}
+
+/* Responsive */
+@media screen and (max-width:400px){
+    *{
+    margin:0;
+}
+#container{
+    background-color: black;
+    height:auto;
+    width:100%;
+    margin:auto;
+    
+}
+#humber{
+    height:30px;
+    width:98;
+    display: none;
+}
+  .hum{
+    display:none;
+}
+
+@media screen and (max-width: 400px) {
+
+    /* SHOW HAMBURGER ON RIGHT SIDE */
+    #humber {
+        display: block;
+        width: 35px;
+        cursor: pointer;
+
+        position: fixed;
+        top: 15px;
+        right: 15px;   /* ← moved to right side */
+
+        z-index: 1001;
+    }
+
+    /* HIDE SIDEBAR INITIALLY */
+    #left {
+        position: fixed;
+        top: 0;
+        left: -250px;   /* Sidebar hidden on the left */
+        width: 250px;
+        height: 100%;
+        background: black;
+        transition: 0.4s ease-in-out;
+        z-index: 999;
+        padding-top: 60px;
+    }
+
+    /* WHEN HAMBURGER CHECKED → OPEN SIDEBAR */
+    #hum:checked ~ #left {
+        left: 0;    /* Slide in from left */
+    }
+
+    /* OPTIONAL: SHIFT CONTENT */
+    #hum:checked ~ #right {
+        margin-left: 250px;
+        transition: 0.4s;
+    }
+}
+
+.colours{
+    color: white;
+}
+
+.homeimg{
+    width:40px;
+    height:40px;
+    margin-left:10px;
+}
+a{
+    color:white;
+    text-decoration: none;
+}
+#library{
+    height:130px;
+    width:86%;
+    background-color: rgb(45, 41, 41);
+    margin-left:8px;
+    border-radius:5px;
+    color:white;
+    padding:10px;
+}
+#library h3{
+    margin-top: 6px;
+}
+#createplay{
+    height:30px;
+    width:70%;
+    border-radius: 15px;
+    background-color:white ;
+    padding:5px;
+    font-weight: bolder;
+}
+#creatplay p{
+    margin-top: 10px;
+}
+#library a{
+    color:black;
+    
+}
+#notice{
+    background-color: black;
+    height:130px;
+    width:80%;
+    margin-left: 22.5px;
+    padding:2px;
+    color:white;
+}
+#notice p   {
+    font-size: 15px;
+    line-height: 25px;
+    margin-top: 10px;
+
+}
+
+#right{
+    height:auto;
+    width:100%;
+    float:right;
+    background-color:black;
+    color:white;
+    margin-left:-20px;
+}
+#top{
+    width:96%;
+    height:auto;
+    padding:10px;
+}
+.songs{
+    height:50px;
+    width:350px;
+    background-color: white;
+    float:left;
+    margin:10px;
+}
+.imgs{
+    height: 50px;
+    width:25%;
+}
+#phead{
+    color:black;
+    margin-top:-40px;
+    margin-left:110px;
+    font-weight: bold;
+}
+#top h1{
+    margin-left:10px;
+    background-color: green;
+}#second h1{
+    margin-left: 10px;
+}
+#second{
+    height:auto;
+    width:70%;
+}
+.artist{
+    height:170px;
+    width:170px;
+    border-radius: 50%;
+    background-color: white;
+    margin:20px;
+    float:left;
+    margin-left:120px;
+    margin-top:30px;
+}
+.circles{
+    height: 170px;
+    width:170px;
+    border-radius: 50%;
+}
+#nowplaying{
+   /* margin-left:100px; */
+   display: none;
+}
+#ends{
+    height:auto;
+    width:97%;
+    padding: 10px;
+}
+.leftimg{
+    height:30px;
+    width:40px;
+}
+.songpic{
+    height:35px;
+    width:40px;
+}
+#table{
+    float: left;
+}
+#rightside{
+    float:right;
+    
+}
+#table tr:hover{
+    background-color: green;
+}
+#best{
+    height: 400px;
+    width:97%;
+     padding:10px;
+     
+
+}
+
+.trend{
+   height:190px;
+   width:140px;
+   background-color: whitesmoke;
+   color:black;
+   font-size:13px;
+   text-align: center;
+   font-weight: bold;
+   float: left;
+   margin:10px;
+   margin-left:22px;
+}
+.trendimg{
+    height:140px;
+    width: 130px;
+    
+}
+.trend a{
+    color:black;
+}
+
+
+}
